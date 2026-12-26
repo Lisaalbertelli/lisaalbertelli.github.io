@@ -12,6 +12,11 @@ author_profile: true
   Maria Kunilovskaya, Gagan Bhatia, Lisa Sophie Albertelli, Yanran Chen, Christian Greisinger, Lotta Kiefer, Christoph Leiter, Subhadeep Roy, Tewodros Achamaleh, Muhammad Arslan Manzoor, Sebastian Pohl, Yufang Hou, and Steffen Eger.  
   *arXiv preprint arXiv:2606.02255.*
 
+  - **[The Relations between Hate Speech and the Structural-Demographic Theory.](https://escholarship.org/uc/item/3sv283px)**  
+  Fabio Celli, Lisa Sophie Albertelli, Maria Silvia Micheli, and Valerio Basile.  
+  *Cliodynamics: The Journal of Quantitative History and Cultural Evolution.*  
+  [DOI](https://doi.org/10.21237/C7clio.53166) | [Dataset](https://huggingface.co/datasets/facells/histohate-cultural-analytics-corpus)
+
 - **Modeling Topics as Linguistic Linked Open Data: A First Attempt Using BERTopic, Ontolex-Lemon and FrAC.**  
   Lisa Sophie Albertelli.  
   *Proceedings of the 10th Workshop on Linked Data in Linguistics (LDL2026)*, pages 1–12, Palma, Mallorca (Spain). ELRA Language Resources Association (ELRA).
