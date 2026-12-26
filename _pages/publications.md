@@ -31,12 +31,3 @@ author_profile: true
   Lisa Sophie Albertelli, Lorenzo Augello, Giulia Calvi, Annachiara Clementelli, Federica Iurescia, and Claudia Corbetta.  
   *Proceedings of the Eleventh Italian Conference on Computational Linguistics (CLiC-it 2025)*, pages 12–20, Cagliari, Italy. CEUR Workshop Proceedings.
 
-## Work in Progress
-
-- **Shared References, Different Contexts: Comparing the Discursive Company of Immigration in UK News and Parliament.**  
-  Mark John Hill, Lisa Sophie Albertelli, Steffen Eger, Sebastian Paolo Raphael Preising, Angelo Salatino, and Barbara McGillivray.  
-  2025. *Manuscript in preparation.*
-
-- **LLM-based Loanword Detection in German Parliamentary Proceedings Across 150+ years.**  
-  Gautam Sinha, Angelina Trümper, Gagan Bhatia, Lisa Sophie Albertelli, and Steffen Eger.  
-  2025. *Manuscript in preparation.*
